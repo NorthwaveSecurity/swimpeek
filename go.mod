@@ -1,6 +1,6 @@
 module github.com/just-oblivious/swimpeek
 
-go 1.24.1
+go 1.25.0
 
 require (
 	github.com/charmbracelet/bubbles v0.21.0
@@ -9,7 +9,7 @@ require (
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/charmbracelet/log v0.4.2
 	github.com/google/uuid v1.6.0
-	golang.org/x/sync v0.17.0
+	golang.org/x/sync v0.21.0
 )
 
 require (
@@ -36,5 +36,5 @@ require (
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	golang.org/x/exp v0.0.0-20250911091902-df9299821621 // indirect
 	golang.org/x/sys v0.36.0 // indirect
-	golang.org/x/text v0.29.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
